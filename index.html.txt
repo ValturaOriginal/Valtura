@@ -1,0 +1,9 @@
+!DOCTYPE html
+html
+head
+  titleSunucumuza Hoşgeldiniztitle
+head
+body
+  h1Sunucu IP play.sunucun.comh1
+body
+html
